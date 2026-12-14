@@ -48,20 +48,12 @@ hl.window_rule({
 	animation = "slide bottom",
 	float = true,
 })
-hl.window_rule({
-	match = { class = "kitty" },
-	no_blur = true,
-})
 hl.layer_rule({
 	match = { namespace = "rofi" },
 	dim_around = false,
 	animation = "slide bottom",
-	blur = false,
-	ignore_alpha = 0.5,
 })
 hl.layer_rule({
 	match = { namespace = "notifications" },
 	animation = "slide right",
-	blur = false,
-	ignore_alpha = 0,
 })

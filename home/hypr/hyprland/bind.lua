@@ -31,7 +31,7 @@ hl.bind(
 )
 hl.bind("SUPER + SHIFT + X", hl.dsp.exec_cmd("cliphist wipe"))
 
-hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"))
+hl.bind("SUPER + SHIFT + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind("SUPER + A", hl.dsp.exec_cmd("hyprpicker -a"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("hyprshot -m region -o $HOME/Pictures/Screenshots"))
 hl.bind("SUPER + G", hl.dsp.exec_cmd("hyprshot -m window -o $HOME/Pictures/Screenshots"))
@@ -62,3 +62,10 @@ hl.bind("SUPER + Y", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
 hl.bind("SUPER + N", hl.dsp.exec_cmd("playerctl next"), { locked = true })
 hl.bind("SUPER + T", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("SUPER + B", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
+
+hl.bind("SUPER + L", function()
+	local current = hl.get_config("general.layout")
+	hl.config({ general = { layout = current == "scrolling" and "dwindle" or "scrolling" } })
+end)
+
+hl.bind("SUPER + SHIFT + D", hl.dsp.exec_cmd("pkill -9 -f '[d]iscord'"))
