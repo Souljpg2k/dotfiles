@@ -30,6 +30,9 @@
     pwvucontrol
     yt-dlp
 
+    quickshell
+    qt6.qtdeclarative
+
     cliphist
     libnotify
     wl-clipboard

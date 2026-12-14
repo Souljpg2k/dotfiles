@@ -123,6 +123,7 @@ vim.lsp.enable({
 	"bashls",
 	"clangd",
 	"gopls",
+	"qmlls",
 	"basedpyright",
 	"rust_analyzer",
 	"ts_ls",
