@@ -31,6 +31,8 @@ hl.bind(
 )
 hl.bind("SUPER + SHIFT + X", hl.dsp.exec_cmd("cliphist wipe"))
 
+hl.bind("SUPER + B", hl.dsp.global("quickshell:bar"))
+
 hl.bind("SUPER + SHIFT + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind("SUPER + A", hl.dsp.exec_cmd("hyprpicker -a"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("hyprshot -m region -o $HOME/Pictures/Screenshots"))
