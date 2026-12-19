@@ -6,7 +6,7 @@ hl.config({
 		extend_border_grab_area = 20,
 		resize_on_border = true,
 		allow_tearing = false,
-		layout = "scrolling",
+		layout = "dwindle",
 		col = {
 			active_border = "rgba(ffffff20)",
 			inactive_border = "rgba(ffffff65)",
@@ -30,8 +30,8 @@ hl.config({
 			scale = 1.0,
 		},
 		blur = {
-			enabled = false,
-			size = 2,
+			enabled = true,
+			size = 1,
 			passes = 1,
 			brightness = 1,
 			contrast = 1,

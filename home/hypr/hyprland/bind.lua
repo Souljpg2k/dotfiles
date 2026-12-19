@@ -64,10 +64,3 @@ hl.bind("SUPER + Y", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
 hl.bind("SUPER + N", hl.dsp.exec_cmd("playerctl next"), { locked = true })
 hl.bind("SUPER + T", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("SUPER + B", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
-
-hl.bind("SUPER + L", function()
-	local current = hl.get_config("general.layout")
-	hl.config({ general = { layout = current == "scrolling" and "dwindle" or "scrolling" } })
-end)
-
-hl.bind("SUPER + SHIFT + D", hl.dsp.exec_cmd("pkill -9 -f '[d]iscord'"))

@@ -19,7 +19,7 @@ in
           {
             monitor = "";
             fit_mode = "cover";
-            path = "~/bg.jpg";
+            path = "~/Pictures/Wallpapers/f3.png";
           }
         ];
       };
