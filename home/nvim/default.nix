@@ -19,6 +19,7 @@ in
       indent-blankline-nvim
       gitsigns-nvim
       conform-nvim
+      bufferline-nvim
     ];
   };
   xdg.configFile = {

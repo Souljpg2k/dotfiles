@@ -79,6 +79,7 @@ require("tokyonight").setup({
 })
 vim.cmd.colorscheme("tokyonight")
 
+require("bufferline").setup({})
 require("nvim-web-devicons").setup({})
 require("lualine").setup({ options = { theme = "tokyonight" } })
 require("nvim-highlight-colors").setup({})
