@@ -3,7 +3,7 @@
     enable = true;
     settings = {
       main = {
-        shell = "bash";
+        shell = "fish";
         font = " JetBrainsMono Nerd Font:size=12";
         pad = "30x30";
         selection-target = "clipboard";

@@ -5,6 +5,8 @@
       set fish_greeting
     '';
     shellAliases = {
+      dot = "~/dotfiles";
+      pkg = "vim ~/dotfiles/home/pkgs/default.nix";
       nrs = "sudo nixos-rebuild switch --flake ~/dotfiles#nixos";
       ncg = "sudo nix-collect-garbage -d";
     };
