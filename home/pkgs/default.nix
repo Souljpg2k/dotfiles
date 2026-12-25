@@ -1,0 +1,39 @@
+{ pkgs, ... }:
+{
+  home.packages = with pkgs; [
+    discord
+    loupe
+    obsidian
+
+    kdePackages.dolphin
+    yazi
+
+    fzf
+    psmisc
+    ripgrep
+    fd
+    tree
+
+    ffmpeg
+    ffmpegthumbnailer
+    obs-studio
+    playerctl
+    pwvucontrol
+    yt-dlp
+
+    cliphist
+    libnotify
+    wl-clipboard
+
+    gnutar
+    unrar
+    unzip
+    zip
+
+    bun
+    gcc
+    cmake
+    ninja
+    pkg-config
+  ];
+}
