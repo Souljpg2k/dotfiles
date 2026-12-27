@@ -8,37 +8,33 @@
         pad = "25x25";
         selection-target = "clipboard";
       };
-      bell = {
-        system = false;
-      };
-      cursor = {
-        style = "block";
-      };
+      bell.system = false;
+      cursor.style = "block";
       colors-dark = {
-        alpha = 1.0;
-        foreground = "e4e4ef";
-        background = "181818";
-        cursor = "181818 ffdd33";
-        selection-foreground = "e4e4ef";
-        selection-background = "484848";
+        alpha = 0.8;
+        foreground = "c9d1d9";
+        background = "0d1117";
+        cursor = "c9d1d9 79c0ff";
+        selection-foreground = "c9d1d9";
+        selection-background = "353a41";
 
-        regular0 = "181818";
-        regular1 = "f43841";
-        regular2 = "73c936";
-        regular3 = "ffdd33";
-        regular4 = "96a6c8";
-        regular5 = "9e95c7";
-        regular6 = "95a99f";
-        regular7 = "e4e4e4";
+        regular0 = "484f58";
+        regular1 = "ff7b72";
+        regular2 = "58a6ff";
+        regular3 = "d29922";
+        regular4 = "58a6ff";
+        regular5 = "bc8cff";
+        regular6 = "39c5cf";
+        regular7 = "b1bac4";
 
-        bright0 = "52494e";
-        bright1 = "ff4f58";
-        bright2 = "73c936";
-        bright3 = "ffdd33";
-        bright4 = "96a6c8";
-        bright5 = "afafd7";
-        bright6 = "95a99f";
-        bright7 = "f5f5f5";
+        bright0 = "6e7681";
+        bright1 = "ffa198";
+        bright2 = "79c0ff";
+        bright3 = "e3b341";
+        bright4 = "79c0ff";
+        bright5 = "bc8cff";
+        bright6 = "39c5cf";
+        bright7 = "b1bac4";
       };
     };
   };
