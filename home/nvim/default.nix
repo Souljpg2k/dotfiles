@@ -9,13 +9,15 @@ in
     viAlias = true;
     vimAlias = true;
     plugins = with pkgs.vimPlugins; [
-      gruber-darker-nvim
+      github-nvim-theme
       nvim-autopairs
       nvim-ts-autotag
       lualine-nvim
+      nvim-web-devicons
       nvim-highlight-colors
       nvim-lspconfig
       blink-cmp
+      conform-nvim
       vim-lastplace
       nvim-treesitter
       (nvim-treesitter.withPlugins (

@@ -38,72 +38,94 @@ map("n", "<leader>e", "<cmd>Explore<cr>")
 
 -- autocmds --
 vim.api.nvim_create_autocmd("FileType", {
-	pattern = { "bash", "c", "go", "python", "rust", "nix", "lua", "html", "css", "astro" },
-	callback = function()
-		vim.treesitter.start()
-	end,
+    pattern = { "bash", "c", "go", "python", "rust", "nix", "lua", "html", "css", "astro" },
+    callback = function()
+        vim.treesitter.start()
+    end,
 })
 
 vim.api.nvim_create_autocmd("FileType", {
-	pattern = "nix",
-	callback = function()
-		vim.opt_local.shiftwidth = 2
-		vim.opt_local.tabstop = 2
-		vim.opt_local.softtabstop = 2
-	end,
+    pattern = { "nix", "c", "cpp" },
+    callback = function()
+        vim.opt_local.shiftwidth = 2
+        vim.opt_local.tabstop = 2
+        vim.opt_local.softtabstop = 2
+    end,
 })
 
 vim.api.nvim_create_autocmd("FileType", {
-	callback = function()
-		vim.opt_local.formatoptions:remove({ "c", "r", "o" })
-	end,
+    callback = function()
+        vim.opt_local.formatoptions:remove({ "c", "r", "o" })
+    end,
 })
 
 -- ui --
-require("gruber-darker").setup({})
-vim.cmd.colorscheme("gruber-darker")
+require('github-theme').setup({
+    options = {
+        transparent = true,
+    },
+})
+vim.cmd.colorscheme("github_dark_tritanopia")
+vim.api.nvim_set_hl(0, "CursorLineNr", {
+    fg = "#79c0ff",
+    bold = true,
+})
 
 require("lualine").setup({ options = { theme = "auto" } })
+require("nvim-web-devicons").setup({})
 require("nvim-highlight-colors").setup({})
 
 -- editing --
 require("nvim-autopairs").setup({})
 require("nvim-ts-autotag").setup({})
 require("blink.cmp").setup({
-	keymap = { preset = "enter" },
-	sources = { default = { "lsp", "path", "snippets", "buffer" } },
+    keymap = { preset = "enter" },
+    sources = { default = { "lsp", "path", "snippets", "buffer" } },
 })
 
 -- lsp --
 vim.diagnostic.config({
-	virtual_text = true,
-	signs = true,
-	underline = true,
-	update_in_insert = false,
+    virtual_text = true,
+    signs = true,
+    underline = true,
+    update_in_insert = false,
 })
 vim.lsp.config("lua_ls", {
-	settings = { Lua = { diagnostics = { globals = { "vim", "hl", "Snacks" } } } },
+    settings = { Lua = { diagnostics = { globals = { "vim", "hl", "Snacks" } } } },
 })
 vim.lsp.config("astro", {
-	cmd = function(dispatchers, config)
-		return vim.lsp.rpc.start({ "astro-ls", "--stdio" }, dispatchers, {
-			cwd = config.cmd_cwd,
-			env = { NODE_PATH = config.root_dir .. "/node_modules" },
-		})
-	end,
-	init_options = {
-		typescript = {},
-	},
+    cmd = function(dispatchers, config)
+        return vim.lsp.rpc.start({ "astro-ls", "--stdio" }, dispatchers, {
+            cwd = config.cmd_cwd,
+            env = { NODE_PATH = config.root_dir .. "/node_modules" },
+        })
+    end,
+    init_options = {
+        typescript = {},
+    },
 })
 vim.lsp.enable({
-	"lua_ls",
-	"nixd",
-	"bashls",
-	"clangd",
-	"gopls",
-	"basedpyright",
-	"rust_analyzer",
-	"astro",
-	"ts_ls",
-	"emmet_language_server",
+    "lua_ls",
+    "nixd",
+    "bashls",
+    "clangd",
+    "gopls",
+    "basedpyright",
+    "rust_analyzer",
+    "astro",
+    "ts_ls",
+    "emmet_language_server",
+})
+
+-- format --
+require("conform").setup({
+    formatters_by_ft = {
+        c = { "clang_format" },
+        cpp = { "clang_format" },
+        go = { "gofmt" },
+    },
+    format_on_save = {
+        timeout_ms = 500,
+        lsp_format = "fallback",
+    },
 })
