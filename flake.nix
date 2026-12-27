@@ -13,6 +13,10 @@
       url = "github:hyprwm/Hyprland";
     };
 
+    hypriv = {
+      url = "github:hyprwm/hypriv";
+    };
+
     helium = {
       url = "github:schembriaiden/helium-browser-nix-flake";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -27,6 +31,7 @@
     {
       nixpkgs,
       home-manager,
+      hypriv,
       helium,
       zen-browser,
       ...
@@ -42,6 +47,7 @@
           home-manager.nixosModules.home-manager
           {
             environment.systemPackages = [
+              hypriv.packages.${system}.default
               zen-browser.packages.${system}.default
               helium.packages.${system}.default
             ];
