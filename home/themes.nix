@@ -37,7 +37,7 @@
       };
       Fonts = {
         general = "\"Inter,12\"";
-        fixed = "\" Iosevka Nerd Font,12\"";
+        fixed = "\"Hack Nerd Font,12\"";
       };
     };
   };
@@ -64,6 +64,10 @@
   xdg.configFile = {
     "menus/applications.menu".source = "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
   };
+
+  xdg.configFile."hypr/hyprtoolkit.conf".text = ''
+    icon_theme = breeze-dark
+  '';
 
   home.packages = with pkgs; [
     kdePackages.breeze-icons
