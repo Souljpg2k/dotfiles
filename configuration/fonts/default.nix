@@ -12,7 +12,7 @@
         "Noto Serif"
       ];
       monospace = [
-        "Iosevka Nerd Font"
+        "Hack Nerd Font Mono"
       ];
       emoji = [
         "Noto Color Emoji"
@@ -24,7 +24,7 @@
     oswald
     poppins
     noto-fonts
-    nerd-fonts.iosevka
+    nerd-fonts.hack
     kanit-font
     libre-baskerville
     material-symbols

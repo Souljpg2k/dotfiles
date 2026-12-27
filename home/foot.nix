@@ -4,7 +4,7 @@
     settings = {
       main = {
         shell = "fish";
-        font = "Iosevka Nerd Font:size=14";
+        font = "Hack Nerd Font Mono:size=12";
         pad = "25x25";
         selection-target = "clipboard";
       };
