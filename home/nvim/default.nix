@@ -17,6 +17,7 @@ in
       nvim-highlight-colors
       nvim-lspconfig
       blink-cmp
+      gitsigns-nvim
       conform-nvim
       vim-lastplace
       nvim-treesitter
