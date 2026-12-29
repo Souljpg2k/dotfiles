@@ -4,9 +4,9 @@
   };
   xdg.configFile."rofi/config.rasi".text = ''
     * {
-        background: #181818;
+        background: #0d1117;
         foreground: #f2f2f7;
-        selected: #2c2c2e;
+        selected: #262c36;
         text-selected: #e5e5ea;
         text-element: #8e8e93;
         textbox: #c7c7cc;
