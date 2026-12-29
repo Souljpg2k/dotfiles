@@ -40,6 +40,7 @@ in
     ];
     extraPackages = with pkgs; [  
       nixd
+      nixfmt
       statix
       clang-tools
       go
