@@ -13,9 +13,6 @@
       };
       modules = [
         {
-          type = "title";
-        }
-        {
           type = "os";
           key = "OS      ";
         }
