@@ -125,6 +125,7 @@ vim.lsp.enable({
     "astro",
     "ts_ls",
     "emmet_language_server",
+    "qmlls"
 })
 
 -- format --

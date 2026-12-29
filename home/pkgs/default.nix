@@ -1,6 +1,9 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
+    quickshell
+    qt6.qtdeclarative
+
     discord
     obsidian
 
