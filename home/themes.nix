@@ -22,6 +22,11 @@
       name = "Inter Display";
       size = 12;
     };
+    gtk4 = {
+      extraConfig = {
+        gtk-application-prefer-dark-theme = true;
+      };
+    };
   };
 
   qt = {
