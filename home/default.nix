@@ -14,7 +14,6 @@
     ./fish.nix
     ./foot.nix
     ./gh.nix
-    ./mako.nix
     ./mpv.nix
     ./rofi.nix
     ./themes.nix
