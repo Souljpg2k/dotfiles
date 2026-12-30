@@ -12,6 +12,7 @@
         "Noto Serif"
       ];
       monospace = [
+        "JetBrainsMono Nerd Font Mono"
         "Hack Nerd Font Mono"
       ];
       emoji = [
@@ -25,6 +26,7 @@
     poppins
     noto-fonts
     nerd-fonts.hack
+    nerd-fonts.jetbrains-mono
     kanit-font
     libre-baskerville
     material-symbols
