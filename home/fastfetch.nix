@@ -5,7 +5,7 @@
       logo = {
         source = "nixos_small";
         padding = {
-          top = 2;
+          top = 1;
         };
       };
       display = {
@@ -35,10 +35,6 @@
         {
           type = "terminal";
           key = "TERMINAL";
-        }
-        {
-          type = "disk";
-          key = "DISK    ";
         }
         {
           type = "cpu";
