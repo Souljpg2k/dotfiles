@@ -1,7 +1,7 @@
 let
   colors = {
-    bg = "rgb(13, 17, 23)";
-    fg = "rgb(229, 229, 234)";
+    bg = "rgb(0, 0, 0)";
+    fg = "rgb(255, 255, 255)";
     time = "rgb(242, 242, 247)";
   };
   fonts = {
@@ -18,9 +18,7 @@ in
       };
       background = {
         monitor = "";
-        path = "screenshot";
-        blur_passes = 3;
-        blur_size = 5;
+        path = "~/Pictures/Wallpapers/bg.jpeg";
       };
       input-field = [
         {

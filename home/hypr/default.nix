@@ -30,6 +30,8 @@ in
     hyprpicker
     hyprshot
     hyprshutdown
+    hyprtoolkit
+    hyprutils
   ];
 
   xdg.configFile = {

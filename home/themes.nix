@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, config, ... }:
 {
   home.pointerCursor = {
     enable = true;
@@ -40,6 +40,9 @@
         icon_theme = "breeze-dark";
         standard_dialogs = "default";
       };
+      Interface = {
+        stylesheets = "${config.xdg.configHome}/qt6ct/qss/dolphin.qss";
+      };
       Fonts = {
         general = "\"Inter,12\"";
         fixed = "\"Hack Nerd Font,12\"";
@@ -51,7 +54,7 @@
     kdeglobals = {
       UiSettings.ColorScheme = "qt6ct";
       Icons.Theme = "breeze-dark";
-   };
+    };
     dolphinrc = {
       ContextMenu.ShowCopyMoveMenu = true;
     };
@@ -67,11 +70,21 @@
   };
 
   xdg.configFile = {
-    "menus/applications.menu".source = "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
+    "menus/applications.menu".source =
+      "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
   };
 
   xdg.configFile."hypr/hyprtoolkit.conf".text = ''
     icon_theme = breeze-dark
+  '';
+
+  xdg.configFile."qt6ct/qss/dolphin.qss".text = ''
+    QToolBar, QStatusBar::item {
+        border: none;
+    }
+    DolphinMainWindow PlacesPanel QScrollBar:vertical {
+        width: 0px;
+    }
   '';
 
   home.packages = with pkgs; [

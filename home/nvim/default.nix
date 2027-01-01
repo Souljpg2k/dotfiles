@@ -38,19 +38,14 @@ in
         ]
       ))
     ];
-    extraPackages = with pkgs; [  
+    extraPackages = with pkgs; [
       nixd
       nixfmt
-      statix
       clang-tools
-      go
       gopls
-      python3
       basedpyright
-      rustc
       rust-analyzer
-      cargo
-      typescript
+      prettier
       typescript-language-server
       emmet-language-server
       astro-language-server

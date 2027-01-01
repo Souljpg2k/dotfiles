@@ -131,9 +131,16 @@ vim.lsp.enable({
 -- format --
 require("conform").setup({
     formatters_by_ft = {
+        nix = { "nixfmt" },
+        lua = { "stylua" },
         c = { "clang_format" },
         cpp = { "clang_format" },
         go = { "gofmt" },
+    },
+    formatters = {
+        prettier = {
+            prepend_args = { "--tab-width", "4" },
+        },
     },
     format_on_save = {
         timeout_ms = 500,

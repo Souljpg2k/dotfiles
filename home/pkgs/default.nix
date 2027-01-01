@@ -37,5 +37,8 @@
     cmake
     ninja
     pkg-config
+    python3
+    rustc
+    go
   ];
 }
